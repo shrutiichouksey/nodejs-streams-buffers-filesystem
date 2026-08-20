@@ -52,3 +52,5 @@ readWholeFile();
 streamFile();
 
 module.exports = { readWholeFile, streamFile, INPUT, OUTPUT };
+
+//index.js
